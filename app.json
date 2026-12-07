@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "TigerPay Portfolio Demo",
+    "slug": "tigerpay-portfolio-demo",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}

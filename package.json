@@ -1,0 +1,18 @@
+{
+  "name": "tigerpay-portfolio-demo",
+  "version": "1.0.0",
+  "private": true,
+  "main": "expo/AppEntry",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "start": "expo start",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "expo": "~54.0.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5"
+  }
+}
